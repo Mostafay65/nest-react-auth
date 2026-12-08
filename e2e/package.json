@@ -12,10 +12,10 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^24.19.2",
-    "oxlint": "^1.93.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^24.19.4",
+    "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2006",
     "typescript": "~6.0.3"
   }
